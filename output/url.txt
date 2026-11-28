@@ -1434,3 +1434,17 @@ a2299065eda36e866c8d0caa5dd8a51f	2026-11-28	https://www.draketo.de/software/curb
 046d08fcc8b558a94c668e7d1f956e5d	2026-11-28	http://adrianroselli.com/2024/05/my-approach-to-alt-text.html	lob:My Approach to Alt Text (2024)
 3fbc623a44976721d945d87b717c5779	2026-11-28	https://www.alexedwards.net/blog/an-overview-of-go-tooling-v2	lob:An Overview of Go's Tooling: Version 2
 c6aec696edf7c2a060a0dea56d0085cd	2026-11-28	https://www.imperialviolet.org/2026/11/15/proofauto2.html	lob:Proof automation in a language
+a82635468b5d64f4c74f304842d0e175	2026-11-29	https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/	lob:Atari Homebrew Awards Cancelled
+9a07605948e8f98cbf66d12125180fd9	2026-11-29	https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/	lob:So, I rewrote my game in C3
+c2b8e1d853a248c629444044f766b4e6	2026-11-29	https://yogthos.net/posts/2026-11-28-native-regions.html	lob:Native regions: a borrow-checked sublanguage inside Clojure
+b6a5cee97c957ececd7252e9ccfe80ee	2026-11-29	https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/	lob:A story about Minecraft, Bukkit, and the GPL (2020)
+2a90bb90ff9fbd9cff99d49349ae7ce1	2026-11-29	https://romshark.github.io/ux-immediate-intent/	lob:Optimistic Update vs. Immediate Intent
+d44c93eae2d18f0e4e1027ce6298bb20	2026-11-29	https://yawn.net/blog/mte-for-mastodon/	lob:Memory Tagging Extension (MTE) exploit mitigation for Mastodon
+4ea7312f5ae356e34932ece5899e4589	2026-11-29	https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt	lob:Spotify September Outage: What we learnt
+3f58acce7d45dee97d137418ab9fea37	2026-11-29	https://nexy.blog/2026/11/13/which-bio/	lob:Rotating bios in Matrix
+92767a3683401f8b7b4329e0f9d2ba60	2026-11-29	https://odin-lang.org/news/soa-and-ispc/	lob:Odin's #soa Compared With ISPC
+b21afcf19361c8f34733af21a40e867f	2026-11-29	https://untested.sonnet.io/notes/let-me-give-you-worms/	lob:Let me Give You Worms
+9394e9d7a6c410d28a1fe0bb5d01046f	2026-11-29	https://blog.zdsmith.com/series/shorthands.html	lob:Subset Park: Shorthands
+8a8387f9bee1c9300e1a7d5428e2a779	2026-11-29	https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html	lob:Classic Shift Ciphers with lens and finite-typelits
+a1f971ca05fa70fe023a3df40a12cfa5	2026-11-29	https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf	lob:FastLanes: Next-gen File Format
+104e7af3725a0fe783b1c9ab34a37098	2026-11-29	https://orcaresist.org/index.html	lob:ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers
