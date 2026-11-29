@@ -1448,3 +1448,19 @@ b21afcf19361c8f34733af21a40e867f	2026-11-29	https://untested.sonnet.io/notes/let
 8a8387f9bee1c9300e1a7d5428e2a779	2026-11-29	https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html	lob:Classic Shift Ciphers with lens and finite-typelits
 a1f971ca05fa70fe023a3df40a12cfa5	2026-11-29	https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf	lob:FastLanes: Next-gen File Format
 104e7af3725a0fe783b1c9ab34a37098	2026-11-29	https://orcaresist.org/index.html	lob:ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers
+ac0bf8c33be15b440ccdd4550a88e30c	2026-11-30	https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors	lob:Post-quantum cryptography is breaking government censors
+cf3308b65728b70546a985e11e8c6929	2026-11-30	https://kyo.iroiro.party/en/posts/why-not-tufte-css/	lob:Would you reconsider your Tufte CSS sidenotes?
+0871685fa5510fbddb45c0aebb428ad1	2026-11-30	https://leanpub.com/quantum-computing-for-software-engineers	lob:I wrote a (free) book on Quantum Computing for Software Engineers
+f800e4e397ecf632432a7a201f9a5f50	2026-11-30	https://kolja.rs/algorithm-d/	lob:A decades-old bug in Knuth's long division
+ab8c5824890814c096a84bcd17f237f3	2026-11-30	https://antonz.org/go-proposals/	lob:Go proposal tracker
+865f8e2592f5bc98b39e7fce601730f2	2026-11-30	https://bugstage.dev	lob:BugStage - Git web server and discussions board for single-maintainers
+58fe0e54155b0d46531a51b6334998d6	2026-11-30	https://lawrencecpaulson.github.io/2026/08/21/Lamport.html	lob:How I came to write THAT paper with Leslie Lamport
+cd5ac7de2a71d7a9cdfa8631a1b48d72	2026-11-30	https://verified-garbage.dev/posts/announcing-verified-garbage/	lob:Verified Garbage: An experimental formally verified cryptography library
+e3dfd02c10cb05c6959848655895bd14	2026-11-30	https://zayenz.se/blog/post/minimizing-partridge-packing/	lob:Minimum Square Partridge Packing with MiniZinc
+03f75e77206c45696bab87185812bbe2	2026-11-30	https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/	lob:Everyone Here Is a Person
+71c9ec01c982ec44b63b83d18c9c6b7c	2026-11-30	https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam#t=711	lob:Reimplementing game servers for fun and giggles (2023)
+7f88f2f19ea64413023fd0982df9b655	2026-11-30	https://pithlessly.github.io/donkey-sentences-and-modules	lob:Donkey Sentences and ML Modules
+853ab2ceceb8dd2dd067c87201357047	2026-11-30	https://arxiv.org/html/2605.10754	lob:The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents
+f06a22ffd9f39abe244bcdf072201ddb	2026-11-30	https://www.lesfichesabebert.fr/TeX/metafun/MetaFunPremierPas.html	lob:Metafun : Premiers pas
+5f8b7a21548253b02f81277555ebb0e2	2026-11-30	https://atproto.how/atproto-spaces-field-guide	lob:AT Protocol Spaces: A Field Guide
+b88243b742c4338e87de20b48b78e59b	2026-11-30	https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency	lob:The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency
