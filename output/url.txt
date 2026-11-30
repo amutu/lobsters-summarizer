@@ -1464,3 +1464,18 @@ e3dfd02c10cb05c6959848655895bd14	2026-11-30	https://zayenz.se/blog/post/minimizi
 f06a22ffd9f39abe244bcdf072201ddb	2026-11-30	https://www.lesfichesabebert.fr/TeX/metafun/MetaFunPremierPas.html	lob:Metafun : Premiers pas
 5f8b7a21548253b02f81277555ebb0e2	2026-11-30	https://atproto.how/atproto-spaces-field-guide	lob:AT Protocol Spaces: A Field Guide
 b88243b742c4338e87de20b48b78e59b	2026-11-30	https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency	lob:The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency
+db6f98f3aef2f5c3ce34bf61fe169084	2026-12-01	https://adventofcode.com/2026/	lob:Advent of Code 2026
+07ed6149515a288bef9cb51f02e59a90	2026-12-01	https://orlp.net/blog/utf8-dfa/	lob:A Better UTF-8 Automaton
+450dd712fe5f0490266f7b85e5d895e5	2026-12-01	https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account	lob:My website is now its own social media account
+7f29ab99985c1889e6e5eb5c8dadc899	2026-12-01	https://www.cs.cmu.edu/learn/index	lob:Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free
+937c7d3a60a050e13846331d8f5963e0	2026-12-01	https://modulovalue.com/blog/touch-id-for-sudo/	lob:You can use Touch ID for sudo
+a8f61e86eaaab98eb3ddbe754d7e166c	2026-12-01	https://lobste.rs/s/pupf4s/what_are_you_doing_this_week	lob:What are you doing this week?
+e5566a8ee6b791a65dad754fd3dbb5a8	2026-12-01	https://www.mattkeeter.com/blog/2026-11-23-snowflake/	lob:An O(N) implicit representation for the Koch Snowflake
+77ccb999edcfa1d17ff76cb43d95a857	2026-12-01	https://gram-editor.com/posts/release-3.6.1/	lob:Gram 3.6.1 released
+6978d9c3b97716840514f06a3150e003	2026-12-01	https://gamesbymason.com/blog/2026/porting-nyc-to-macos/	lob:I ported my Vulkan game engine to macOS in one day
+925f3e2f4d280ee825ba7c1b4b58458d	2026-12-01	https://danielmangum.com/posts/how-immutable-rot/	lob:How Immutable is Your Immutable Root of Trust?
+7f8e59807e242c0cf4c92c1b312e9a73	2026-12-01	https://formalverification.fail/	lob:What formal verification is in reality
+4b979d452183afbe7f079c51edaba293	2026-12-01	https://markwylde.com/quackui/	lob:OLAP style reporting on DuckDB files
+63ca8a8eecc9a90673e1bcf1b7a8ffa3	2026-12-01	https://arxiv.org/abs/1809.10756	lob:An Introduction to Probabilistic Programming (2021)
+4b403942a439488a547d1152d5d1bb38	2026-12-01	https://www.usb2shell.com/	lob:usb2shell: Root on Linux from a USB Plug-In
+7f9e8731afdbd21991d798d9e753e9fe	2026-12-01	http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html	lob:Refurb weekend: Silicon Graphics Fuel ... times two
