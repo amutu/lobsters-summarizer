@@ -1479,3 +1479,13 @@ e5566a8ee6b791a65dad754fd3dbb5a8	2026-12-01	https://www.mattkeeter.com/blog/2026
 63ca8a8eecc9a90673e1bcf1b7a8ffa3	2026-12-01	https://arxiv.org/abs/1809.10756	lob:An Introduction to Probabilistic Programming (2021)
 4b403942a439488a547d1152d5d1bb38	2026-12-01	https://www.usb2shell.com/	lob:usb2shell: Root on Linux from a USB Plug-In
 7f9e8731afdbd21991d798d9e753e9fe	2026-12-01	http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html	lob:Refurb weekend: Silicon Graphics Fuel ... times two
+ecc98fc0716a889367b726eda016d9a3	2026-12-02	https://ohadravid.github.io/posts/2026-11-list-of-slop/	lob:The Big List of Slop
+19004899f365e85833aaf74512a86046	2026-12-02	https://age-encryption.org/pq-warning	lob:age and post-quantum cryptography
+7fcade88521337e701f97a34eb7c8f7e	2026-12-02	https://entropicthoughts.com/killed-any-mutants-recently	lob:Killed any mutants lately?
+8d532310a19fd6e99bb58e411a4af118	2026-12-02	https://dunin.dundns.eu/	lob:Trace a recursive DNS lookup in your browser
+3e17d2f1f40ef8d38b625e01b695bfc0	2026-12-02	https://timhutton.github.io/2026/11/30/mechanical-computer.html	lob:A design for a mechanical computer
+c937043b6550d6e6ae173855a2f9cda4	2026-12-02	https://tecolot.com/	lob:Tecolot - Native terminal for macOS
+8dbc4d662ad5dac2621b3d28b59b52b3	2026-12-02	https://typesig.pl/2026/11/21/advent-of-proof-2026.html	lob:Advent of Proof 2026 Edition
+07a76cb302bcce4a1b25cd07a6b66820	2026-12-02	https://ducklabs.com/news/2026/12/01/duckdb-scales	lob:DuckDB Scales: DuckDB for the Long-Tail of Workloads
+da2348c5102887ae5e59906ea61d69a8	2026-12-02	https://www.microcontroland.org/en/projet.html	lob:The Microcontrôland project
+b545bf4ad5aee4f797a58e4e7862c762	2026-12-02	https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc	lob:Advent of microarchitecture
