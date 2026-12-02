@@ -1489,3 +1489,17 @@ c937043b6550d6e6ae173855a2f9cda4	2026-12-02	https://tecolot.com/	lob:Tecolot - N
 07a76cb302bcce4a1b25cd07a6b66820	2026-12-02	https://ducklabs.com/news/2026/12/01/duckdb-scales	lob:DuckDB Scales: DuckDB for the Long-Tail of Workloads
 da2348c5102887ae5e59906ea61d69a8	2026-12-02	https://www.microcontroland.org/en/projet.html	lob:The Microcontrôland project
 b545bf4ad5aee4f797a58e4e7862c762	2026-12-02	https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc	lob:Advent of microarchitecture
+6bb3baeca752da6d0434dd35f2c05751	2026-12-03	https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html	lob:Take care redacting WebP images
+141c438fdb13c2bc27734da9b4da7755	2026-12-03	https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0	lob:Continuwuity v26.11.0
+a4b9d569edcf711b2cb711e9ad52f5b7	2026-12-03	https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/	lob:Implementing 128-bit atomics in Cranelift
+c98a8eee77d62eea3bc6815aba106fdf	2026-12-03	https://dotat.at/@/2026-12-02-approx-count.html	lob:counting large numbers of events in small floating point registers
+40cc6daa9197593c75d935217babbfff	2026-12-03	https://www.datagubbe.se/keycurcab/	lob:The Cabinet of Keyboard Curiosities
+2c86e1d426049554953db294ed8b52ce	2026-12-03	https://harelang.org/blog/2026-12-01-hare-0.26.3-released/	lob:Hare 0.26.3 released
+bbc2a4e98d5b84aff71f7eaf7995c79c	2026-12-03	https://laravel.com/blog/introducing-laravel-for-rust	lob:Introducing Laravel Rust
+8a1e8c3fe8674e2b5420a82fef9de3da	2026-12-03	https://www.joshwcomeau.com/css/bevel-corners/	lob:Creating Beveled Corners with “corner-shape”
+cc109119489df4fad3534a751fe3f1cb	2026-12-03	https://itch.io/jam/nesdev-compo-2026	lob:NESDev Compo '26
+2a68a4529e7950920c6f35ee180b0df4	2026-12-03	https://sourceware.org/pipermail/gdb/2026-December/052392.html	lob:DDD-3.5.0 - Debugger GUI released
+2f826d6e9481eb565cb8423d25542561	2026-12-03	https://meejah.ca/blog/peer-programming	lob:Peer (to peer) Programming
+9014c18d49b126276cc8af4d3312d376	2026-12-03	https://shokado.org/	lob:Shokado GPU Compiler Infrastructure
+ead14fc383ad29ecc6d6a8f6c78e9f8c	2026-12-03	https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/	lob:Manually Creating a ZFS Pool From Mismatched Drives
+2f35e4ed6f068ba10da7ea2adc545a00	2026-12-03	https://sadservers.com/advent2026	lob:Advent of Sysadmin 2026
