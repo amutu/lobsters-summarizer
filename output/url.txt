@@ -1503,3 +1503,22 @@ cc109119489df4fad3534a751fe3f1cb	2026-12-03	https://itch.io/jam/nesdev-compo-202
 9014c18d49b126276cc8af4d3312d376	2026-12-03	https://shokado.org/	lob:Shokado GPU Compiler Infrastructure
 ead14fc383ad29ecc6d6a8f6c78e9f8c	2026-12-03	https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/	lob:Manually Creating a ZFS Pool From Mismatched Drives
 2f35e4ed6f068ba10da7ea2adc545a00	2026-12-03	https://sadservers.com/advent2026	lob:Advent of Sysadmin 2026
+bd4d15014dbfe7e1b0921854a21924ed	2026-12-04	https://cachebag.sh/journal/palindrome/	lob:1.1.1.1 is a palindrome
+583493e2142c99dae40b377102781faf	2026-12-04	https://ergaster.org/thoughts/mitos-helix-successor/	lob:I realized that Mitos looks like an appealing successor to Helix
+988882bfc6c133136fc59871bc2e448f	2026-12-04	https://kitsonkelly.com/posts/demise-of-deno	lob:The Demise of Deno
+b145a1d55fc14142012ad7e21cda7102	2026-12-04	https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html	lob:Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+8cbbefc7624d7933306d8b9ad274a72c	2026-12-04	https://lr0.org/blog/p/winxp/	lob:An interactive reading of the leaked Windows XP source code
+6730179085844027b65493ecfae675ed	2026-12-04	https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1	lob:Interview with Dov Alperin from Materialize on (streaming) databases
+df62bcd105569638a47d55c56a60b958	2026-12-04	https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab	lob:tabnet: an intranet you join by opening a tab
+d88b84ec36d2883cffae33b26f902f05	2026-12-04	https://nobe4.fr/posts/nixos-specialisations/	lob:NixOS specialisations
+a015cb1cd6b59556a0c18d0fca8afa92	2026-12-04	https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/	lob:Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop
+9e46cc8ce13c82762623200bd2ac6f3e	2026-12-04	https://oxetene.net/why-x86-is-unfathomably-bloated/	lob:Why x86 is unfathomably bloated
+3d329d971e9c5f2267c37af45b37d451	2026-12-04	https://brooker.co.za/blog/2026/11/30/correctness	lob:A Correctness Approach for Modern Systems Software
+9678f2b16d989879cddd28be3c807076	2026-12-04	https://www.htmhell.dev/adventcalendar/2026/1/	lob:HTML esoterica - en-GB vs en_GB
+6fd2836a925eb15992906ebaa66f11ec	2026-12-04	https://ergaster.org/thoughts/pimalaya-first-stable-release/	lob:An email, calendar, and contacts all-in-one engine is exciting, actually
+d5d359211df7d8aaf77405ef307d4e04	2026-12-04	https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock	lob:Behind the tools that made Thief and System Shock
+1178f2d3b39b7186be184af664fba499	2026-12-04	https://futhark-lang.org/blog/2026-12-04-webgpu.html	lob:WebGPU - Futhark on your GPU in your browser
+ff7031582a1d2d74d4666deb2af73063	2026-12-04	https://eprint.iacr.org/2026/2913	lob:A Collision for 38-Step SHA-256
+2ab0d62549973d84349f51bc6f550e1b	2026-12-04	https://ankursethi.com/blog/terminal-emulators-complex-scripts/	lob:I can’t type Hindustani into my terminal emulator, and that makes me very sad
+d78cd03dcae89f60620b9bced21b6a18	2026-12-04	https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open/	lob:2027 Gem Fellowship: Applications are Open
+1acb990ec3288b32234f52d170c9acf2	2026-12-04	https://willcrichton.net/notes/verus-lean-bitset/	lob:Proof-Oriented Programming in Verus vs. Lean
