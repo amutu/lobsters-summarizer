@@ -1522,3 +1522,15 @@ ff7031582a1d2d74d4666deb2af73063	2026-12-04	https://eprint.iacr.org/2026/2913	lo
 2ab0d62549973d84349f51bc6f550e1b	2026-12-04	https://ankursethi.com/blog/terminal-emulators-complex-scripts/	lob:I can’t type Hindustani into my terminal emulator, and that makes me very sad
 d78cd03dcae89f60620b9bced21b6a18	2026-12-04	https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open/	lob:2027 Gem Fellowship: Applications are Open
 1acb990ec3288b32234f52d170c9acf2	2026-12-04	https://willcrichton.net/notes/verus-lean-bitset/	lob:Proof-Oriented Programming in Verus vs. Lean
+50650183961162ed1358364cdc655783	2026-12-05	https://bauer.codes/post/2026/12/post-quantum-github-ssh/	lob:Post-Quantum GitHub SSH
+7400fa8187f55e30a44b8fa4d3bd8257	2026-12-05	https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend	lob:What are you doing this weekend?
+a80d255de2c9e7aa055f854c33359afc	2026-12-05	https://lume.land/blog/posts/lume-4/	lob:The future of Lume
+12d81e47317a5c61113fd9a5a2eb2d8f	2026-12-05	https://ziglang.org/devlog/2026/#2026-12-04	lob:Package Conflict Management and Build System Documentation
+46913d855c8b79f6d21b912f8ecc4d02	2026-12-05	https://behdad.org/doc/from-paper-to-screen.pdf	lob:from paper to screen: HarfBuzz and the shaping of digital text
+0632f94bd42df2a4dbb984ccec1909d5	2026-12-05	https://youtu.be/OC0j7A2hn3A	lob:Odin Just Broke Its ABI (On Purpose)
+c496081c1bd1fda4795ae369a6f55748	2026-12-05	http://luaj.org/luaj/3.0/README.html	lob:luaj, an implementation of Lua for JVM/J2ME
+7c2c031cbfaafaefed970a681ac924e5	2026-12-05	https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean	lob:Formally verifying Erlang/Elixir programs with embedded Lean proofs
+097020718d9193b1cfb7a637922303af	2026-12-05	https://polyproto.org/blog/2026/12/04/pqc-situation	lob:A Statement on Replacing Ed25519, and on Quantum-Secure polyproto
+97b3faf0ac2f3dfb80da3755b5a4c359	2026-12-05	https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta	lob:Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta
+9ed63600cd275a2029d3fc1c0334791d	2026-12-05	https://evancz.dev/towards-proof-of-authorship	lob:Towards Proof of Authorship
+0e71604583afac4a9792d1797adaad93	2026-12-05	https://hofstede.it/the-t480-is-back-my-freebsd-151-laptop-from-boot-to-browser/	lob:The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser
