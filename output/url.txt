@@ -1534,3 +1534,12 @@ c496081c1bd1fda4795ae369a6f55748	2026-12-05	http://luaj.org/luaj/3.0/README.html
 97b3faf0ac2f3dfb80da3755b5a4c359	2026-12-05	https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta	lob:Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta
 9ed63600cd275a2029d3fc1c0334791d	2026-12-05	https://evancz.dev/towards-proof-of-authorship	lob:Towards Proof of Authorship
 0e71604583afac4a9792d1797adaad93	2026-12-05	https://hofstede.it/the-t480-is-back-my-freebsd-151-laptop-from-boot-to-browser/	lob:The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser
+34e11a79a39d7b54d9d02e6e83e18a31	2026-12-06	https://blog.euhe.eu/posts/second-hand-router-backdoor/	lob:My second-hand 5G router came with a Tailscale backdoor named after me
+192424b0c906dbe5703ae384412cd8af	2026-12-06	https://fzakaria.com/2026/12/04/software-purpose-built-for-nix	lob:Software purpose built for Nix
+d2215cd65000d690f6691df6c3a241f1	2026-12-06	https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW	lob:Snapshot tests in Gleam: smarter testing, less work
+515dd280f24e0145eb07a049fbd7b426	2026-12-06	https://modulovalue.com/blog/vectorizing-ascii-decoding/	lob:ASCII Validation from 2.5 to 114 GB/s with SIMD
+0e20ca68c002e14048c5aa9d61aac02b	2026-12-06	https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html	lob:Capitulation Address: Realise Software for Social Need
+6386224be353bda836351ceef5f794c4	2026-12-06	https://00f.net/2026/12/04/minisign2/	lob:Minisign 2 is here
+41107597e015c0f0348bdd5b404a0f72	2026-12-06	https://meowni.ca/posts/metronomes/	lob:Metronomes in JavaScript (2019)
+a7a54d5b0f1dcfc6ee5e6597048ea730	2026-12-06	https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/	lob:addEventListener discards duplicates
+e380a832f02cb7e7003cabab84bebbc0	2026-12-06	https://discourse.nixos.org/t/colmena-0-6-0-released/81681	lob:NixOS deployment tool Colmena 0.6.0 released
