@@ -1543,3 +1543,16 @@ d2215cd65000d690f6691df6c3a241f1	2026-12-06	https://youtu.be/0eosFpn0ywo?is=CDIj
 41107597e015c0f0348bdd5b404a0f72	2026-12-06	https://meowni.ca/posts/metronomes/	lob:Metronomes in JavaScript (2019)
 a7a54d5b0f1dcfc6ee5e6597048ea730	2026-12-06	https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/	lob:addEventListener discards duplicates
 e380a832f02cb7e7003cabab84bebbc0	2026-12-06	https://discourse.nixos.org/t/colmena-0-6-0-released/81681	lob:NixOS deployment tool Colmena 0.6.0 released
+6e02f35c9a9810d7cc676d9b5540ed05	2026-12-07	https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/	lob:What are the filter / map / reduce of error handling?
+5064d769373c0b82ebb7b456982ba4f6	2026-12-07	https://hackernoon.com/the-last-human-release-of-sqlite	lob:The Last Human Release of SQLite
+04697d7ca87050fe4c748811428894b9	2026-12-07	https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/	lob:Intel Xe3 vs Apple M2 bfloat16 gap
+e16d2deaf63b23541e5be00cf9582f46	2026-12-07	https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html	lob:Intel Hyper-Threading bug in multiple Core CPU generations
+c4ff683abf4684e42c76035d82ed2364	2026-12-07	https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html	lob:Embedded Rust from Scratch
+6f67cf085122fcf5a2faa16061fa4ac0	2026-12-07	https://www.forester-notes.org/K9UX/	lob:How we sped up Forester by 10x
+7b05d87738c0ff84972a6489f591c935	2026-12-07	https://puszke.itch.io/asepritemodelmaker	lob:Aseprite Model Maker 3D
+16b334f331c238c7caac9c24179c47d8	2026-12-07	https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302	lob:Turning BIRD configuration language into NixOS modules through lexer and parser specifications
+40d428ab6cdda7eed301c75162a070e5	2026-12-07	https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html	lob:Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)
+eaef50be664bcc87cc511102d2317463	2026-12-07	https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf	lob:Expert commentaries on AI-generated mathematical proofs
+5cac6c87d8066717e47949298e5a557b	2026-12-07	https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9	lob:Steam, WebKit and the Road to Mac OS 9
+bc12ab8a376cae7ef6c986a871c5ba21	2026-12-07	https://www.youtube.com/watch?v=AVTuFuE55Pg	lob:Programming Domain Warping: Water, Fire and everything in between
+d660a8138559b830ae578cc26f74e6a6	2026-12-07	https://www.youtube.com/watch?v=vwCx2FraWYg	lob:Why we fail to build software
