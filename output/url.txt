@@ -1556,3 +1556,21 @@ eaef50be664bcc87cc511102d2317463	2026-12-07	https://serfatysylvia.github.io/AI-p
 5cac6c87d8066717e47949298e5a557b	2026-12-07	https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9	lob:Steam, WebKit and the Road to Mac OS 9
 bc12ab8a376cae7ef6c986a871c5ba21	2026-12-07	https://www.youtube.com/watch?v=AVTuFuE55Pg	lob:Programming Domain Warping: Water, Fire and everything in between
 d660a8138559b830ae578cc26f74e6a6	2026-12-07	https://www.youtube.com/watch?v=vwCx2FraWYg	lob:Why we fail to build software
+5af3d79b1c226ee235b5dd9b65de7515	2026-12-08	https://xogium.me/sans-ai-reads-fine-to-ai	lob:Sans AI reads fine to AI. It doesn't read at all to me
+540e51173a433a42e04669650929e0f5	2026-12-08	https://blog.happyfellow.dev/economics-be-damned/	lob:Economics be damned
+760c3b318fdcfa19ebdd753807e9b348	2026-12-08	https://refactoringenglish.com/blog/tech-stack-first-book/	lob:The Tech Stack for My First Book
+68ca52dec52dd049319d4b85caeff8a2	2026-12-08	https://gracefulliberty.com/articles/document-everything/	lob:Document Everything
+488c435e8dfb2fc8b75a9ca5c6422b32	2026-12-08	https://lobste.rs/s/31am7r/what_are_you_doing_this_week	lob:What are you doing this week?
+97b976c3f03465490e2d2756289ef0cf	2026-12-08	https://hex.pm/blog/security-incident-follow-up	lob:Security incident follow-up
+6f8ded5d80d2f45b4abf6646acc835f4	2026-12-08	https://simonkoeck.com/writeups/google-formbox-django-template-rce	lob:How I Found an RCE on www.google.com
+3ff72e9c365228a655b796aa6034078c	2026-12-08	https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/	lob:The CertiRocq Verified Compiler
+6020228078b5333c5e6b298b32a1a0e7	2026-12-08	https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html	lob:Using 4016017 threads and asynchronous exceptions to solve AoC1.1
+e9a34a90d84a4d76351edfe772ab60bd	2026-12-08	https://edvong.com/stop-generic-type-explosion/	lob:How to Stop Generic Type Explosion in Rust
+0f2bbafc0d5d2e49b6da31fe756c77dd	2026-12-08	https://kerkour.com/rust-fast-cryptography	lob:Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly
+363da3503576370a1a922a697781d101	2026-12-08	https://ahelwer.ca/post/2026-12-06-tla-tutorial/	lob:Create your own TLA+ tools
+4e93232fc90e59c1a515900e06e1038f	2026-12-08	https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/	lob:More progress on the book
+231093b112f7fa4f82aef2f6030eb37e	2026-12-08	https://noteflakes.com/articles/2026-12-07-steadfast-update-3	lob:Steadfast Update III - It's Coming Together
+338faecd1e9bb1b6de4792a9ad9b9861	2026-12-08	https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/	lob:If you use Tokio, you should override the default allocator
+6d16f0ba4fa05a21553a19271713005b	2026-12-08	https://agus.red/writeups/tcp-port-hijack/	lob:Unprivileged Linux TCP port hijack (CVE-2026-143532)
+8400b8bee2a43d074e00c7b438ae8879	2026-12-08	https://heydonworks.com/article/the-command-element/	lob:The command element
+d95fd25debb1255a2337e69e4a1697a9	2026-12-08	https://vitalik.eth.limo/general/2026/05/18/fv.html	lob:A shallow dive into formal verification
