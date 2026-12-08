@@ -1574,3 +1574,17 @@ e9a34a90d84a4d76351edfe772ab60bd	2026-12-08	https://edvong.com/stop-generic-type
 6d16f0ba4fa05a21553a19271713005b	2026-12-08	https://agus.red/writeups/tcp-port-hijack/	lob:Unprivileged Linux TCP port hijack (CVE-2026-143532)
 8400b8bee2a43d074e00c7b438ae8879	2026-12-08	https://heydonworks.com/article/the-command-element/	lob:The command element
 d95fd25debb1255a2337e69e4a1697a9	2026-12-08	https://vitalik.eth.limo/general/2026/05/18/fv.html	lob:A shallow dive into formal verification
+cdbdee19eabe7133503e8422ba8a93db	2026-12-09	https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/	lob:Zig, C, Rust and Go: Which One for Which Job
+00667b50b745af90a515c85ef48fdd5b	2026-12-09	https://ratfactor.com/cards/html-code-blocks	lob:Formatting code blocks in HTML
+aecb16c6ff86ffc5f7e4848b98c95021	2026-12-09	https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf	lob:Gödel’s letter to von Neumann (1956)
+3f8604d73362002119ef12212fe93e44	2026-12-09	https://anneal.rs/	lob:Anneal : Formal verification for Rust programs in Lean 4
+9bc65d760a238ef72900e5d49eabd09f	2026-12-09	https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/	lob:Who compiled the compiler? Verifying the OCaml bootstrap
+00943b9c780e0c5a81d3cd4e25419d6b	2026-12-09	https://open-letter-web-devs.stardustdb.com/	lob:An open letter to web framework authors
+56f90fb07a8058416d4e92681479b781	2026-12-09	http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html	lob:Inside the Intel 8087 chip: logarithm algorithms
+2e84b61bd16ceb8b7997df7ca1c16792	2026-12-09	https://www.honeycomb.io/blog/incident-report-ingestion-outage	lob:Incident Report: Ingestion Outage
+188c92005dde8a8d7b05ddc355358de9	2026-12-09	https://mrbruh.com/zoom/	lob:Finding a zero-day RCE in Zoom's custom video codec
+c543d23612df5e2a749a85cb9bde4294	2026-12-09	https://liljedue.dk/blog/maximum-subarray-sum/	lob:From Sequential to Parallel Maximum Subarray Sum
+994332d025c84943e2f8a2f1c72d902e	2026-12-09	https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/	lob:Playing Whack-a-Mole with Syslinux
+2070271b36ba24a198b12431a8860a80	2026-12-09	https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html	lob:What AI math is like: a look into the sub-n-log-n multiplication algorithm
+504c09280b3dff567353393fee3bfdd2	2026-12-09	https://technop.org/blog/tpde/	lob:Making rustc faster with TPDE
+a5db4781ff3f6ca8eec55f4c82f0975a	2026-12-09	https://spiraldb.com/blog/life-in-the-fastlanes	lob:Life in the fastlanes (2024)
