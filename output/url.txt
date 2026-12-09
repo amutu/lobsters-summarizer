@@ -1588,3 +1588,18 @@ c543d23612df5e2a749a85cb9bde4294	2026-12-09	https://liljedue.dk/blog/maximum-sub
 2070271b36ba24a198b12431a8860a80	2026-12-09	https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html	lob:What AI math is like: a look into the sub-n-log-n multiplication algorithm
 504c09280b3dff567353393fee3bfdd2	2026-12-09	https://technop.org/blog/tpde/	lob:Making rustc faster with TPDE
 a5db4781ff3f6ca8eec55f4c82f0975a	2026-12-09	https://spiraldb.com/blog/life-in-the-fastlanes	lob:Life in the fastlanes (2024)
+35dfd99d127c2efc66983bb90684e3a5	2026-12-10	https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup	lob:What is your personal infosec setup?
+0b88334ddeccd66efdfb1217adc392dc	2026-12-10	https://neovim.io/news/release-0.13/	lob:Neovim 0.13: Multicursor, Remote-SSH, vim.async
+9642233df22a7ce20b905b876c4a4114	2026-12-10	https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/	lob:Installing NetBSD 11.1 on a HP Jornada 680 in 2026
+46d1efd913802afe3e24cf147d53f781	2026-12-10	https://people.csail.mit.edu/rachit/post/specs/	lob:Systems & Specs
+07052bea1453d5de77cb999c26107b6a	2026-12-10	https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html	lob:Managing Ubuntu desktops
+66885ae1746c2ce618ef999059dfd10e	2026-12-10	https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december	lob:Lobsters NYC Meetup on the 11th of December
+6ffe304a36309759a6a7ab853c820c46	2026-12-10	https://www.youtube.com/watch?v=XJ351LOvpf0	lob:Building a home wifi router
+f1c5442d84823692b6fd7137e90acd17	2026-12-10	https://www.slcyber.io/research/nemesiis-writeup	lob:NemesIIS: The Path to RCE in Microsoft IIS
+8cdf0c6c2d95e4c4de960b6381792dba	2026-12-10	https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/	lob:Welcome to the all new Bluefin
+f700ba92a6d9dcd01d78276e48192f9e	2026-12-10	https://alexsci.com/blog/uuids-and-idor/	lob:Why UUIDs won't protect your secrets
+38b47bfe383bc4cce1b2e226c80c7ea8	2026-12-10	https://jnkr.tech/blog/deriving-transducers	lob:Deriving Transducers
+87006688c8eefbe66beb1eed7fd1c6db	2026-12-10	https://owl.billpg.com/what-type-of-uuid-should-i-use/	lob:What type of UUID should I use? (2025)
+929fe741c5205b8e608053269031c160	2026-12-10	https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html	lob:Et tu .NET?
+a679ac87867de8f3e45d971d2723eee6	2026-12-10	https://www.mripard.dev/2026/12/09/drm-state-readout.html	lob:Hardware State Read-Out in Kernel Mode-Setting (KMS)
+46085b73754699a297f99109814534c6	2026-12-10	https://hologram.page/blog/hologram-v0-13	lob:Hologram v0.13: R.I.P. Loading Spinner
