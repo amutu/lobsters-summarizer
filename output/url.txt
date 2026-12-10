@@ -1603,3 +1603,22 @@ f700ba92a6d9dcd01d78276e48192f9e	2026-12-10	https://alexsci.com/blog/uuids-and-i
 929fe741c5205b8e608053269031c160	2026-12-10	https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html	lob:Et tu .NET?
 a679ac87867de8f3e45d971d2723eee6	2026-12-10	https://www.mripard.dev/2026/12/09/drm-state-readout.html	lob:Hardware State Read-Out in Kernel Mode-Setting (KMS)
 46085b73754699a297f99109814534c6	2026-12-10	https://hologram.page/blog/hologram-v0-13	lob:Hologram v0.13: R.I.P. Loading Spinner
+62827e32c4435a161c309d1d6852739a	2026-12-11	https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/	lob:libexpat and Sorona.xyz are not on the same team
+8e26c485032cba6856e78fb0d19a3f78	2026-12-11	https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/	lob:The x86-64 levels do not match the hardware
+4a3fac0af8c01a2e077f2f4e63840f4f	2026-12-11	https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/	lob:Unpatched critical vulnerabilities in orjson
+2ea2b4d42a774f663c51b3602405301c	2026-12-11	https://figsoda.github.io/nix-quiz/	lob:nix quiz
+eb41460a3bcd218ad838bf80d56871f7	2026-12-11	https://www.benjoffe.com/fast-hebrew-date	lob:A 10x faster Hebrew Date algorithm
+b3996e9d59f45090c2071cd3faabb0c7	2026-12-11	https://eaton-works.com/2026/12/10/god-mode-at-the-border/	lob:God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems
+2934cffcc452ba6a0b5da61ae41f845b	2026-12-11	https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types	lob:Formal verification of Elixir's set-theoretic types
+0dfdada97f29b25a02e8f81e519739a2	2026-12-11	https://samhenri.gold/blog/20261209-rebuild-what-exactly/	lob:Rebuild What, Exactly?
+39acd53d3cfc5facac39a6b7b8e501a8	2026-12-11	https://www.honeybadger.io/blog/load-shedding/	lob:Load shedding: how we protect ingestion from one customer
+f978d09a164961e0d98846ace8e28c53	2026-12-11	https://www.redox-os.org/news/this-month-261130/	lob:This Month in Redox - November 2026
+fe82fa937f74660c0bb7a6c59dbde3a9	2026-12-11	https://vague-desktop.org/	lob:VAGUE Desktop Project
+d884df65de228194f506fda7c12e8ad4	2026-12-11	https://pdiffley.dev/blog/rust_tokio_vs_std_mutex	lob:Rust Tokio Mutex vs Std Mutex: It's not about performance
+132dc3f314f5d4a03e5f2ae5ee2f142a	2026-12-11	https://blog.phoenixrd.com/post-quantum-mls/	lob:Post-quantum MLS
+fdfb44e3cb7344306b989557810d8a88	2026-12-11	https://home.expurple.me/posts/the-more-dependencies-the-better/	lob:The More Dependencies, the Better
+5487467b4324bcd979214ff5d8250079	2026-12-11	https://addons.mozilla.org/en-US/firefox/addon/certchecker/	lob:CertCheck: Firefox extension to quickly identify websites using ECC P-256
+42d2f6134b6a8ab35e99bd51e05a1eea	2026-12-11	https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa	lob:Pure CSS Windows Solitaire (no JavaScript)
+8c4412a06b3f497d6cff5997e33f4b4e	2026-12-11	https://notatallshaw.dev/specifiers/	lob:PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly
+bc72f0f2ea7ff714ac1bdae18c64783b	2026-12-11	https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/	lob:A better description of lsm trees
+1c7d47ba99fb2a945fea0482e38f2406	2026-12-11	https://www.youtube.com/watch?v=_SGloEchcog	lob:Why Nobody Made C Memory Safe, Until Now
