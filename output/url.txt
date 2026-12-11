@@ -1622,3 +1622,16 @@ fdfb44e3cb7344306b989557810d8a88	2026-12-11	https://home.expurple.me/posts/the-m
 8c4412a06b3f497d6cff5997e33f4b4e	2026-12-11	https://notatallshaw.dev/specifiers/	lob:PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly
 bc72f0f2ea7ff714ac1bdae18c64783b	2026-12-11	https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/	lob:A better description of lsm trees
 1c7d47ba99fb2a945fea0482e38f2406	2026-12-11	https://www.youtube.com/watch?v=_SGloEchcog	lob:Why Nobody Made C Memory Safe, Until Now
+1bff3b06c87f16825de36c1e4f08f70c	2026-12-12	https://gowtham.dev/blog/1-111-class.html	lob:1.111B Class .xyz domains
+3d18568668520baca9a9df2499f78194	2026-12-12	https://servo.org/blog/2026/12/11/servo-0.9.0-release/	lob:Servo 0.9.0 (or November in Servo)
+d5d0d3c4cd82cddec09b26fe3593c09f	2026-12-12	https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html	lob:Sony's Camera BootROM Backdoor
+729b7e657d77c4328e2df175aa9d4760	2026-12-12	https://writethatblog.substack.com/p/why-write-engineering-blog-posts	lob:Why write engineering blog posts?
+dd568cc0c7038c1f9837bcecb5ffd078	2026-12-12	https://inko-lang.org/news/inko-0-22-0-released/	lob:Inko 0.22.0 released
+b497bfba4bacac36dd215b1e33e95322	2026-12-12	https://buttondown.com/hillelwayne/archive/formal-methods-theater/	lob:Formal Methods Theater
+7613ae235ec60bf4572e2d6e6d26de9e	2026-12-12	https://cryptography-letter.ai/	lob:A Statement from Cryptography Researchers
+f3f8e9afc855e2340c40c73f17dbc117	2026-12-12	https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend	lob:What are you doing this weekend?
+e7738811b33f9fa37cb27628065a94bd	2026-12-12	https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup	lob:Austin, TX Lobsters meetup?
+6cf2997c6acc402c32535dd7a5407f8b	2026-12-12	https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html	lob:Breaking HDCP 2.x - Keys in the Firmware
+d114c4d5533cad6dd3602ad3489c31b2	2026-12-12	https://blog.github.com/security/update-on-the-may-2026-github-security-incident/	lob:Update on the May 2026 GitHub security incident
+3edb1fde1ccdee2496762294208272a6	2026-12-12	https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus	lob:Formally Verifying Authorization Decisions with Verus
+892920f00808797c8227d5dd90a97c79	2026-12-12	https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/	lob:Simple Self-Sovereign OpenBadges (V2)
