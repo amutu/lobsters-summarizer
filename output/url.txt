@@ -1635,3 +1635,22 @@ e7738811b33f9fa37cb27628065a94bd	2026-12-12	https://lobste.rs/s/wd9tvg/austin_tx
 d114c4d5533cad6dd3602ad3489c31b2	2026-12-12	https://blog.github.com/security/update-on-the-may-2026-github-security-incident/	lob:Update on the May 2026 GitHub security incident
 3edb1fde1ccdee2496762294208272a6	2026-12-12	https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus	lob:Formally Verifying Authorization Decisions with Verus
 892920f00808797c8227d5dd90a97c79	2026-12-12	https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/	lob:Simple Self-Sovereign OpenBadges (V2)
+3b34569181abf914d41893b22373dc48	2026-12-13	https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/	lob:Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond
+2f2e0abb445187e9effb3766aac45fa0	2026-12-13	https://www.stylewarning.com/posts/miser/	lob:Miser: an economical Common Lisp
+3ff712e3aee5ab42ab3492cba1985576	2026-12-13	https://blacklight.science/posts/papers-report-rng-data	lob:Hundreds of papers report randomly generated numbers as data
+e14c25e2d546ad1a35a15d0e93a5614a	2026-12-13	https://belkadan.com/blog/2026/12/realloc/	lob:We can do better than realloc
+8c4a655f654d12acb898a75cdd0ba389	2026-12-13	https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html	lob:An offline computer fed through a webcam data diode
+8c102fea6e63ddcf32cfd27436b87d2a	2026-12-13	https://www.emacsconf.org/2026/	lob:EmacsConf 2026
+16ed29c7c374290958939410033c968c	2026-12-13	https://zellij.dev/news/rex-closed-source	lob:Zellij: Our position on Rex and Superlogical
+bf9c47945c516129a86551925ee33467	2026-12-13	https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/	lob:Common Lisp data structures
+8fc3f023d77099f10fe380d06604184b	2026-12-13	https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm	lob:Reminder: London meetup tomorrow at 1pm
+46cab521725d0f113c065c29f97c285c	2026-12-13	https://jpegxl.info/art/	lob:JXL Art Gallery – JPEG XL
+383a9b4be4a2c9179491e1e977029b82	2026-12-13	https://blog.plover.com/math/two-kinds-of-theorems.html	lob:There are two kinds of theorems
+1d50faf2094a6ded26c09632878d1724	2026-12-13	https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html	lob:Advent of NT 4
+428af78f72a497c39f445dd77c7cb1f9	2026-12-13	https://tk.inc/blog/l4-in-small-pieces/	lob:L4 In Small Pieces
+e0801ae87c9962162fd9cae858d677ec	2026-12-13	http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/	lob:Software archaeology: a hard-coded check for Hyperterminal in WinExec
+b7b1a2b5c293c93eda6e28554a74f4cf	2026-12-13	https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/	lob:microecta: A lightweight library for enumerative program synthesis
+5200f78f1744660d77e7ea7093d9f315	2026-12-13	https://joshua.hu/chatgpt-fail-loading-firefox	lob:WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?
+f37e75041912c6a1d1b9254401f1c32d	2026-12-13	https://carette.xyz/posts/how_do_i_compute/	lob:How I compute: an opinionated nerd post for computer nerds
+968e821fe03ebe8141f6f95b4c6442ce	2026-12-13	https://eprint.iacr.org/2026/3187	lob:A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm
+b1168e2c042bb21b9b1508d29fe016c3	2026-12-13	https://rubycentral.org/news/an-agreement-and-whats-next/	lob:An Agreement with André, and What's Next
