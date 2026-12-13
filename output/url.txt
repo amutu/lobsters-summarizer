@@ -1654,3 +1654,10 @@ b7b1a2b5c293c93eda6e28554a74f4cf	2026-12-13	https://www.linkedin.com/posts/tritl
 f37e75041912c6a1d1b9254401f1c32d	2026-12-13	https://carette.xyz/posts/how_do_i_compute/	lob:How I compute: an opinionated nerd post for computer nerds
 968e821fe03ebe8141f6f95b4c6442ce	2026-12-13	https://eprint.iacr.org/2026/3187	lob:A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm
 b1168e2c042bb21b9b1508d29fe016c3	2026-12-13	https://rubycentral.org/news/an-agreement-and-whats-next/	lob:An Agreement with André, and What's Next
+428311efdf5a4721240364c66683d2ad	2026-12-14	https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089	lob:And now we are Rust
+185b4606c62c0ad6bce7a4361b690f59	2026-12-14	https://jnkr.tech/blog/unboxed-multiple-returns	lob:Multiple Return Values, Without Boxing
+8e17546437ed4409d64bfaffbebe4742	2026-12-14	https://www.painterengine.com/	lob:PainterEngine
+87d3f82d54fc8607e79b6c3d5d19afe8	2026-12-14	https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite	lob:Is xsync.Map Still Worth It After Go's sync.Map Rewrite?
+6475bd4b280df26fc6756941a9133901	2026-12-14	https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router	lob:Setting the DHCP DNS server on a Funbox (SoftAtHome) router
+9787a0afb650aeb758719b366ec0cd86	2026-12-14	https://subjective.work/blog/saenguine/en.html	lob:SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers
+c3f148331fba47177fefe8392d8908ca	2026-12-14	https://risemsr.github.io/blog/2026-12-12-palcs/	lob:A Proof Annotation Language for C#
