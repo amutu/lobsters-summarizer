@@ -1661,3 +1661,18 @@ b1168e2c042bb21b9b1508d29fe016c3	2026-12-13	https://rubycentral.org/news/an-agre
 6475bd4b280df26fc6756941a9133901	2026-12-14	https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router	lob:Setting the DHCP DNS server on a Funbox (SoftAtHome) router
 9787a0afb650aeb758719b366ec0cd86	2026-12-14	https://subjective.work/blog/saenguine/en.html	lob:SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers
 c3f148331fba47177fefe8392d8908ca	2026-12-14	https://risemsr.github.io/blog/2026-12-12-palcs/	lob:A Proof Annotation Language for C#
+883d180e1a8d09fdd5e5edc1ea03a421	2026-12-15	https://www.htmhell.dev/adventcalendar/2026/11/	lob:Let's Code Like It's 1995
+0c9ff3606df6998a7f4eba0c218a00a0	2026-12-15	https://lobste.rs/s/mksrel/what_are_you_doing_this_week	lob:What are you doing this week?
+16da339837548fe33779f78c0374aae1	2026-12-15	https://projectbullrun.org/statements/20261214-cuberoot.html	lob:Cube-root attacks
+72aeb2c3c3bd4dd51a985535b1d66e9e	2026-12-15	https://dn42.burble.com/additional/horb/	lob:horb of the mivvel
+3bc7a71b6ae96f09106bcb03099633b4	2026-12-15	https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html	lob:goboscript is a text-based programming language that compiles to Scratch
+d7646e49f29ffe2477e78c79cd8f0ba1	2026-12-15	https://gendx.dev/blog/2026/12/14/ascii-validation.html	lob:UTF-8 vs. ASCII validation in Rust
+ea01d6bdab5fba94f7b70f16b232f4ef	2026-12-15	https://dram.page/p/allkeysgenerator-weak/	lob:The case of the linear key: allkeysgenerator
+11b99b731b1db75b2ed1dd12caaa1719	2026-12-15	https://emacsconf.org/2026/talks/canvas/	lob:Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)
+d5ea7ec67b020df5d782b7f27027ec48	2026-12-15	https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/	lob:Analyzing the Buildkite incident on Nov 11, 2026
+59b58f68a8b6b2eee124c8e45de89ed9	2026-12-15	https://lobste.rs/s/qnpm6s/podcast_recommendations	lob:Podcast Recommendations?
+87a6dae67f082e37707d14f73234b78a	2026-12-15	https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/	lob:Optimizing Top-K Per Group Queries in Apache DataFusion
+8c4aa2808a64a481b770967a58c5c1fa	2026-12-15	https://rustsec.org/advisories/RUSTSEC-2026-0675.html	lob:RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key
+4f12697df6b551a8acf7daf58042376f	2026-12-15	https://taggart-tech.com/edge/	lob:Kill Your Darlings: Your Network Edge Needs to Go
+2fbb47997f514f0cb5793dfde1c21e07	2026-12-15	https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations	lob:Poor man’s dynamic derivations
+da58fa33eaeb2befe79243a87a323aad	2026-12-15	https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/	lob:Starting WireGuard Interfaces Automatically with Launchd on macOS
