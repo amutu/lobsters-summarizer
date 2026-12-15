@@ -1676,3 +1676,21 @@ d5ea7ec67b020df5d782b7f27027ec48	2026-12-15	https://surfingcomplexity.blog/2026/
 4f12697df6b551a8acf7daf58042376f	2026-12-15	https://taggart-tech.com/edge/	lob:Kill Your Darlings: Your Network Edge Needs to Go
 2fbb47997f514f0cb5793dfde1c21e07	2026-12-15	https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations	lob:Poor man’s dynamic derivations
 da58fa33eaeb2befe79243a87a323aad	2026-12-15	https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/	lob:Starting WireGuard Interfaces Automatically with Launchd on macOS
+b55cf1df982384ce0cbbe46b99da1899	2026-12-16	https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html	lob:MNT Research: AI Policy
+42d965e523291aceaaca303b224ada4d	2026-12-16	https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End	lob:The Apparent End Of The Road For Oracle VirtualBox
+0dc07f8829233b608e3723cfbd2f47f4	2026-12-16	https://luke8086.dev/neonterm/	lob:NeonTerm - A new terminal emulator for DOS, with support for Unicode
+53ec5907f64feb98316c7f2fc22c76a5	2026-12-16	https://bal-e.org/speed/krabby/2026/building-a-query-system/	lob:building a query system
+621ac6ed3f117d453cbdf6bf60b4290a	2026-12-16	https://www.freebsd.org/releases/15.2R/relnotes/	lob:FreeBSD 15.2
+e753802e13bd38b063018cab53c1fdba	2026-12-16	https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/	lob:I Already Had OpenSSH
+9095f81372ec9b5321ed2acb3b3611dd	2026-12-16	https://www.youtube.com/watch?v=1Lka-hNXP74	lob:Has TV firmware been optimised to illegitimately pass reviewer tests?
+8d4c6607a70ae3333b8c113bdc1227ec	2026-12-16	https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/	lob:Haiku Activity & Contract Report, November 2026
+774f611c3d968b8708a4ff447f017982	2026-12-16	http://www.p01.org/T%2B973/	lob:T+973 by p01
+e25306d3988526e96d0bc9f1f7bd3543	2026-12-16	https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt	lob:PSA: Upcoming changes to default text format in Qt
+2f845a9073b8e971362accb2ca8a0074	2026-12-16	https://spirali.github.io/blog/apfmt/	lob:apfmt: A Pretty Expressive Rust formatter
+71952183471d90934b23d4d7b5cc0243	2026-12-16	https://bettersoftwareconference.com	lob:Better Software Conference 2026
+738b2922e0c0593dda9c88646d70c506	2026-12-16	https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol	lob:I Spent the Weekend Cloning IRC to the Gemini Protocol
+e3b863b4baa1a7ca33323844565fa7b5	2026-12-16	https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/	lob:Fast Software Rendered 3D Graphics in an Interpreted Language
+90ae3c2e1a17d63527c81dc133bd0b6a	2026-12-16	https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects/	lob:building a query system: large projects
+fedbb1422d8e762c9a4e7cd377a5c24c	2026-12-16	https://ispcol.potaroo.net/2026-12/bdn.html	lob:Big Dumb Networks
+cabae5efa0dbbc26847246c048ee2623	2026-12-16	https://maevyn.codes/open-source-inc	lob:Open Source, Inc: The World's Largest Company Doesn't Even Exist
+df7b46f5b9e26936768167b1df72f338	2026-12-16	https://nadi.nl/open-call	lob:Open call: €10-€60 million programme for entrepreneurial tech and science leaders
