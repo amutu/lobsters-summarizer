@@ -1694,3 +1694,20 @@ e3b863b4baa1a7ca33323844565fa7b5	2026-12-16	https://pointersgonewild.com/2026-12
 fedbb1422d8e762c9a4e7cd377a5c24c	2026-12-16	https://ispcol.potaroo.net/2026-12/bdn.html	lob:Big Dumb Networks
 cabae5efa0dbbc26847246c048ee2623	2026-12-16	https://maevyn.codes/open-source-inc	lob:Open Source, Inc: The World's Largest Company Doesn't Even Exist
 df7b46f5b9e26936768167b1df72f338	2026-12-16	https://nadi.nl/open-call	lob:Open call: €10-€60 million programme for entrepreneurial tech and science leaders
+e6106cbccdc2e7393c479048a4e975eb	2026-12-17	https://xkcd.com/3338/	lob:Internet Friends
+073e921a0dea262d16c9cfe15674726b	2026-12-17	https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/	lob:Even old CPUs are fast. Stop assuming cryptography is expensive
+86c0b711a940ada1f4b66f48e59598fe	2026-12-17	https://dynomight.net/feed-readers/	lob:Feed readers have design issues
+7671f858c312ebc8a457f7bc4af11004	2026-12-17	https://quin.fyi/posts/paperback-rust.html	lob:Rewriting Paperback in Rust, mostly by hand
+1b7bfcde383709017f807a9b11144ca8	2026-12-17	https://00f.net/2026/12/09/post-quantum-jwt/	lob:Post-quantum JWT and HTTP headers
+d88e59b8d16e6e60e28cf1b4e3d25154	2026-12-17	https://blog.robur.coop/articles/2026-12-14-mnet-offload.html	lob:When OCaml can be "faster" than C in another virtual memory space
+407f0e969449cbe9aac851d2a50cb5b9	2026-12-17	https://joeyh.name/blog/entry/the_one_ring/	lob:The one ring
+f1582697c4f89b988d00c7f8b296a03b	2026-12-17	https://hexagonmath.org/pdf/2612.02490v1	lob:Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms
+abe46fc338191696a3879fb84996dad9	2026-12-17	https://arxiv.org/abs/2612.23814	lob:Faster Program Loading on Linux
+1fcb469b106f7d5450edf2f86242a7ec	2026-12-17	https://sigma-star.at/blog/2026/12/xenomai-intro/	lob:Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai
+0529d81d22c22e04453e7bc389085cbd	2026-12-17	https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/	lob:A native API for Linux configuration: varlink + systemd
+2ea5e3f424d099d30c2c03179b2dca55	2026-12-17	https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e	lob:HeimdallOS: why we forked Talos Linux
+b8c711bd5a367600cca52725e387938a	2026-12-17	https://lyra-website.avrame.workers.dev/blog/termina/	lob:Termina: a lightweight Warp-style terminal
+361529c72a0372c52845662136b766c5	2026-12-17	https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters	lob:Nftables, named sets, and counting things (some notes)
+ce300040d714890ed2085c6a1f9a6534	2026-12-17	https://youtu.be/xAFb4Mo5ElQ	lob:The Maths Behind Face Morphing in 1991
+df70da0708d9b9cb0013dcc98aacbe47	2026-12-17	https://seclists.org/oss-sec/2026/q4/1214	lob:CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6
+71a6962d2ebe97eb088d326e095b7276	2026-12-17	https://brandur.org/fragments/db-rankings	lob:I built an alternative DB ranking
