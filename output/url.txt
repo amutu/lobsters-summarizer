@@ -1711,3 +1711,18 @@ b8c711bd5a367600cca52725e387938a	2026-12-17	https://lyra-website.avrame.workers.
 ce300040d714890ed2085c6a1f9a6534	2026-12-17	https://youtu.be/xAFb4Mo5ElQ	lob:The Maths Behind Face Morphing in 1991
 df70da0708d9b9cb0013dcc98aacbe47	2026-12-17	https://seclists.org/oss-sec/2026/q4/1214	lob:CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6
 71a6962d2ebe97eb088d326e095b7276	2026-12-17	https://brandur.org/fragments/db-rankings	lob:I built an alternative DB ranking
+1e6e68978f7324100b1c983782b0a6aa	2026-12-18	https://www.phoronix.com/news/VirtualBox-Fork-Likely	lob:Former VirtualBox Developers Looking At Creating A Fork
+fb68862265d870e1b008d8a6185e1f12	2026-12-18	https://artingh.com/posts/introducing-htc/index.html	lob:Introducing HTC, The Haskell Typechecker
+2dde8595c239946b302810ac18f301b2	2026-12-18	https://www.youtube.com/watch?v=LctBimd4ewk	lob:Devine Lu Linvega - Computers in Amber | Øredev 2026
+46535d4e94d63aa77e9554f1f19f00bc	2026-12-18	https://offpunk.net/index.html	lob:Offpunk, an offline-first command-line browser
+38c9fe0c365b878ca4b22fb5de6c96c8	2026-12-18	https://1password.com/blog/security-incident-technical-analysis-nov-2026	lob:Technical analysis of the November 2026 security incident
+831a9ab34774ae12aad9a908ff473478	2026-12-18	https://aphyr.com/posts/432-rip-kovacs	lob:RIP, Kovacs
+57fe486ac4cbe71417c0470fdf714d3d	2026-12-18	https://www.phoronix.com/news/X.Org-Server-26.1	lob:X.Org Server 26.1 Released (First Major In Five Years)
+92facd280a5bb0a5f6638e20362ac7ad	2026-12-18	https://brooker.co.za/blog/2026/12/08/incorrectness.html	lob:Correct Software II: What Went Wrong
+01c3c931d9c2b9eb1faff63fe94834bc	2026-12-18	https://www.mend.io/blog/mend-renovate-10th-anniversary/	lob:Renovate celebrates its 10th anniversary
+444b825da3519bc80e325be0ae300af4	2026-12-18	https://aoeu.us/advent-of-kludge/	lob:Advent of Kludge
+a74d55c5b20e412b77f53428c8684570	2026-12-18	https://go.dev/blog/go-256ecc-pqc	lob:Go, 256-bit ECC, and Post-Quantum Cryptography
+82f9680324f7610f107f795ffcb64370	2026-12-18	https://ploum.net/2026-12-17-5years-offpunk.html	lob:5 years and 100Gb of offline web browsing
+90a38863888c0118d7091b7607b2a270	2026-12-18	https://blog.python.org/2026/12/abi3t/	lob:Stable ABI for Free-Threaded Builds
+f94723ce13162f2da203bc56d84c334b	2026-12-18	https://blog.kacaii.dev/3n46vsd6u3k2t	lob:Rendering mermaid diagrams with Lustre
+31267fea7678565950784f81e747d800	2026-12-18	https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor	lob:LSX - the first UNIX on a Microprocessor
