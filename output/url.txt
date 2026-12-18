@@ -1726,3 +1726,20 @@ a74d55c5b20e412b77f53428c8684570	2026-12-18	https://go.dev/blog/go-256ecc-pqc	lo
 90a38863888c0118d7091b7607b2a270	2026-12-18	https://blog.python.org/2026/12/abi3t/	lob:Stable ABI for Free-Threaded Builds
 f94723ce13162f2da203bc56d84c334b	2026-12-18	https://blog.kacaii.dev/3n46vsd6u3k2t	lob:Rendering mermaid diagrams with Lustre
 31267fea7678565950784f81e747d800	2026-12-18	https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor	lob:LSX - the first UNIX on a Microprocessor
+9a4f7d419fdb7fce765c9b1afe81cc24	2026-12-19	https://carette.xyz/posts/money_vs_justice/	lob:The irony behind Anna's Archive shutdown
+4cf1510c66281e1b9539e9b15bfd3342	2026-12-19	https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html	lob:The ADHD simulator
+c326c24f290d2141541e11438365ac94	2026-12-19	https://lwn.net/SubscriberLink/1113183/274435b7696666a2/	lob:Git prepares for its 3.0 release
+c2462277e80339b204bfd76f2b965213	2026-12-19	https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information	lob:Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information
+ea307845b87cf7c40d2373fd4091fce1	2026-12-19	https://crowdhailer.me/2026-12-17/8-years-with-gleam/	lob:8 years with Gleam
+c01a068382a8daeb3ba04fcadad5f8f4	2026-12-19	https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend	lob:What are you doing this weekend?
+eff184ddd93b83b80184e8c35f3c1fb0	2026-12-19	https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor	lob:It took me 13 years to build a successor to Excel VBA
+f51b34633d0f28ecca8accf267dc1d67	2026-12-19	http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt	lob:The resurrection of StaLIN
+daeffd803e1c69c207631dd045fedc1a	2026-12-19	https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/	lob:With Zen 6, AMD remains the memory-level parallelism champion
+fc03f677cbfae9d70df5b1b9ebbedb73	2026-12-19	https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong	lob:Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong
+72896f6cc28d0a86fe47a5b4de2227d9	2026-12-19	https://seriot.ch/security/macos_securityd_system.html	lob:macOS securityd hands the System keychain master key to any process
+3e7798ef83554f81d37d7b743b95e699	2026-12-19	https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/	lob:Ultra-Portable Data Center: Part Three
+270e50657f3de22f53b7029f97075350	2026-12-19	https://pooladkhay.com/posts/virtualization-research-on-microkernels/	lob:Virtualization Research on Microkernels
+6a094ff3de1a53c75154550c03bab331	2026-12-19	https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/	lob:Advancing CATALINK: A verifiable, secure crisis communications system
+706052324c60b6583b756a149a3d7a9c	2026-12-19	https://serjective.org/yugo/	lob:The Yugo Programming Language
+dc9903cf9a88388c466ce7a62c874e97	2026-12-19	https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html	lob:Making a tiny FPGA + MCU SoM
+6ffb6af679fed2478da933b565a10b9e	2026-12-19	https://mitxela.com/projects/precision_clock_xl	lob:Precision Clock XL
