@@ -1743,3 +1743,16 @@ fc03f677cbfae9d70df5b1b9ebbedb73	2026-12-19	https://discord.com/blog/how-discord
 706052324c60b6583b756a149a3d7a9c	2026-12-19	https://serjective.org/yugo/	lob:The Yugo Programming Language
 dc9903cf9a88388c466ce7a62c874e97	2026-12-19	https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html	lob:Making a tiny FPGA + MCU SoM
 6ffb6af679fed2478da933b565a10b9e	2026-12-19	https://mitxela.com/projects/precision_clock_xl	lob:Precision Clock XL
+414ecd1c41bd3a53a852ac2143516bb8	2026-12-20	https://areweoverelectronyet.com	lob:Are we over Electron yet?
+96e52740c4eada10714a025ed982ea7b	2026-12-20	https://modulovalue.com/blog/bugs-in-a-verified-parser/	lob:Three bugs in Anthropic's verified Rattle parser
+e3c25219cd928b4baae4eea0fa63f763	2026-12-20	https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/	lob:Now you can change GNOME default terminal
+32db4b60c01da62e64af8c48c3d307e4	2026-12-20	https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html	lob:Semantic Versioning is Dead
+d7fad2da33dd5199eef510e64de22265	2026-12-20	https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/	lob:Deploying a payphone on a tiny Pacific Island for fun and zero profit
+783d292a6abd49f1973034f1c61c2a6b	2026-12-20	https://blog.prosody.im/channel-binding/	lob:XMPP Channel Binding
+975cef5cfb8c5b757cd9d220ad725022	2026-12-20	https://linebender.org/blog/progress-since-fearless-simd-1-0/	lob:Progress on Fearless SIMD since v1.0
+678c0c4c8938a1161ad48a8a552b45a4	2026-12-20	https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20	lob:Nitrokey is now  FIDO Level 2 certified
+7d788ab42941b9d8ab108bc5617d06a8	2026-12-20	https://byhand.website/	lob:byhand.website
+9a8a1e11dcf40d7878357e33628ac4fc	2026-12-20	https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/	lob:The internet didn't get worse, you just got old
+207795eef175fa3137f255d8b81059a9	2026-12-20	https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452	lob:OpenWrt: Changes to the Security Support Policy
+4b2e759858eaab6feb043a1dbae6b2fa	2026-12-20	https://projectzero.google/2026/12/linux-ip-concurrency.html	lob:Concurrency in the Linux IP stack using RSS and IP fragmentation
+a39ccfcf8d5fc253068f98f795cee8dd	2026-12-20	https://www.youtube.com/watch?v=_qa5iWdfNKg	lob:Practical Pigment Mixing for Digital Painting
