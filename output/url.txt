@@ -1756,3 +1756,13 @@ d7fad2da33dd5199eef510e64de22265	2026-12-20	https://nickvsnetworking.com/deployi
 207795eef175fa3137f255d8b81059a9	2026-12-20	https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452	lob:OpenWrt: Changes to the Security Support Policy
 4b2e759858eaab6feb043a1dbae6b2fa	2026-12-20	https://projectzero.google/2026/12/linux-ip-concurrency.html	lob:Concurrency in the Linux IP stack using RSS and IP fragmentation
 a39ccfcf8d5fc253068f98f795cee8dd	2026-12-20	https://www.youtube.com/watch?v=_qa5iWdfNKg	lob:Practical Pigment Mixing for Digital Painting
+e7c35a48e013bb430f7782d5d1b84f0e	2026-12-21	https://www.youtube.com/watch?v=5Xhs11FMI0w	lob:Adobe Must Die
+5e640ea8367ea4863460272d7fcd6470	2026-12-21	https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/	lob:The idea was so cool, I just had to try it
+63b72b48acf73fd9e16199f9a5e09c83	2026-12-21	https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/	lob:We have protobuf at home
+5977c62f0ebd0e720dc3bfabbc6cdad8	2026-12-21	https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593	lob:Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19
+ae052ef6991de2eabce12a1e0c584f32	2026-12-21	https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/	lob:Ruby 4.1 Is the Most Memory Efficient Version of Ruby
+1e067d9d0c8c1542af79bbeba606a571	2026-12-21	https://carette.xyz/posts/one_project_all_responsible/	lob:Built it, own it
+91bb074d04af06bea3fbf9c9e4647992	2026-12-21	https://johnlian.net/posts/wingdex/	lob:Is this a pigeon? (×300)
+ce960b090cab65b2656460a4c1a0f6c6	2026-12-21	https://asciipr0n.com/bonnie/art.html	lob:You can tell
+3a176da7709d63a7d21f2e157f0e6f87	2026-12-21	https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling	lob:Oxygen Labs Project Experimenting With New KDE Styling Concepts
+54d5e040fb7d59e7a494e5c9728d74a3	2026-12-21	http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html	lob:Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly
