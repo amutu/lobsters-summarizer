@@ -1766,3 +1766,20 @@ ae052ef6991de2eabce12a1e0c584f32	2026-12-21	https://railsatscale.com/2026-12-19-
 ce960b090cab65b2656460a4c1a0f6c6	2026-12-21	https://asciipr0n.com/bonnie/art.html	lob:You can tell
 3a176da7709d63a7d21f2e157f0e6f87	2026-12-21	https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling	lob:Oxygen Labs Project Experimenting With New KDE Styling Concepts
 54d5e040fb7d59e7a494e5c9728d74a3	2026-12-21	http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html	lob:Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly
+1b6802df8a18734147ff2f606bca22b4	2026-12-22	https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i	lob:I want to write good documentation, how do I become a better technical writer?
+6ae493601f5bc3c2fea87475a70700b4	2026-12-22	https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1	lob:How well does your favorite database simplify a WHERE filter?
+b3a8a96240d2c6428aeb22ace3c9e6ab	2026-12-22	https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/	lob:Guix deployed on Top-500 supercomputer Adastra
+5515c320199b1b318f547bce0737df54	2026-12-22	https://words.filippo.io/yubikey-agent-pqc/	lob:yubikey-agent, Now with Post-Quantum SSH Keys
+5f393a28323875262e9a9fa7e12f52b8	2026-12-22	https://openwrt.org/releases/25.12/notes-25.12.7	lob:OpenWrt 25.12.7 - Service Release
+7f673fd73fc922c85494930526d183fb	2026-12-22	https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week	lob:What are you doing this week?
+aebe997fc3153912c7802f821a9d42e6	2026-12-22	https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/	lob:Migrating from HCP Terraform to OpenTofu: What We Learned
+d31c2ecb3da9ee5f74b85b2f07a5c220	2026-12-22	https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/	lob:Pattern Matching for C++29
+31d9ee08745aec5d84e70c90fbe3fb6a	2026-12-22	https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/	lob:The NetBSD Underneath Xen, NVMM and ZFS
+d229065ebd046e57583b2f71fd937fa5	2026-12-22	https://boajs.dev/blog/2026/12/21/temporal-release-1-0	lob:Temporal v1.0: temporal_rs is now temporal
+f8cc6f7baa4f4edb52d452c9db319d02	2026-12-22	https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/	lob:GitHub Apps now trust Actions workflows as credentials
+d2fddf19a4407bda2b032b24433128d1	2026-12-22	https://www.youtube.com/watch?v=vgLJN18-FWI	lob:How I made a custom game engine and released my first indie game
+d22a7b0fd25664f3c7d3b31e8c0ef5f8	2026-12-22	https://xorvoid.com/lockfree_programming_a_mental_model.html	lob:Lockfree Programming: A Mental Model (2023)
+5dd0dc89b353f61c0bfe10dc6de227fc	2026-12-22	https://blog.github.com/open-source/git/highlights-from-git-2-98/	lob:Highlights from Git 2.98
+6d566ff6880e0b932fdfefeb63085438	2026-12-22	https://www.youtube.com/watch?v=8v0lqe8j58Y	lob:The Invisible Prison
+8acf0ee8231b97b084ccd1879b94acd1	2026-12-22	https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore	lob:We're probably looking at the end of running "stable versions"
+3ae474692845c233be65e5ec5664d83b	2026-12-22	https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge	lob:Freedom of Association counts for your forge
