@@ -1783,3 +1783,24 @@ d22a7b0fd25664f3c7d3b31e8c0ef5f8	2026-12-22	https://xorvoid.com/lockfree_program
 6d566ff6880e0b932fdfefeb63085438	2026-12-22	https://www.youtube.com/watch?v=8v0lqe8j58Y	lob:The Invisible Prison
 8acf0ee8231b97b084ccd1879b94acd1	2026-12-22	https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore	lob:We're probably looking at the end of running "stable versions"
 3ae474692845c233be65e5ec5664d83b	2026-12-22	https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge	lob:Freedom of Association counts for your forge
+a03b8481b4aae99479cb9fb0cda60059	2026-12-23	https://seanmonstar.com/blog/rising-cost-of-hyper-security/	lob:The Rising Cost of Securing hyper
+7d55250d18b001909dbe7eb4252c2d87	2026-12-23	https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf	lob:AI in programming languages theory: a position paper
+5e01478539dc74f9e975da14df83d181	2026-12-23	https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/	lob:Apple has a private CSS property to add Liquid Glass effects to web content
+69c6fc2cac6ae951aaee5d833fee4ada	2026-12-23	https://luminousmen.com/post/the-joy-of-missing-out/	lob:The Joy of Missing Out
+09fb032ebd61fdc448262f471685b178	2026-12-23	https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/	lob:Investigating Pangram's false positives and building my own AI detector
+3a158e71219da56186efe7ad74045298	2026-12-23	https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/	lob:The Death of Flash
+7c867e03a4e2a5282caddbf72fc7ab5a	2026-12-23	https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html	lob:Spritely Goblins v0.19.0: End-to-end encrypted relays
+5d17c9c03e76492bec280ab3e6e22da9	2026-12-23	https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/	lob:2027 will be a pivotal year for Rust
+a6f120e23007caf2d21d9d961cd97628	2026-12-23	https://www.alexvear.com/blog/dirigo/	lob:Dirigo: A fast and small Clojure HTTP request router engine
+2635a9df3eebc6b0708c4f8829a64780	2026-12-23	https://vimeo.com/127605643	lob:Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)
+382e094f77298139cd5704e5d0084445	2026-12-23	https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/	lob:Curl 2026 unwrapped with graphs
+9383724936cfe7ff00e313551e059d88	2026-12-23	https://www.marginalia.nu/log/19-website-discoverability-crisis	lob:The Small Website Discoverability Crisis
+ce0263ee4b7049f533bf991230a7802a	2026-12-23	https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html	lob:Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements
+ccab836e22d3fc275503543135710a4c	2026-12-23	https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/	lob:Only 1024 bytes to reveal your character encoding
+62a4571f41a09cf81d0d9d11ab2c4f3c	2026-12-23	https://matttproud.com/blog/posts/meteo-counter-cyclical.html	lob:Meteorology: Countercyclical Diurnal Cycles
+5e9419796056bbcdb364e3144fc39171	2026-12-23	https://proofsandprompts.com/	lob:Proofs and Prompts
+7ec120f64c32077c584bd3be1f4da7ed	2026-12-23	https://libcbench.clickhouse.com/	lob:libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms
+8b01f8d1e24321e5e6cdb12a82d4a35f	2026-12-23	https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21	lob:More Permissive Assignment Expression Grammar
+3dadac754466f6386bfd71217b8e5648	2026-12-23	https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html	lob:Addressing Head-of-Line Blocking in Raft
+e659091e5e2acf3800d98fe314bb4d28	2026-12-23	https://www.youtube.com/watch?v=2v4gI2tIaNg	lob:Jiggle physics in Excel
+d14c0f74cc503aea517374f0c1b993a8	2026-12-23	https://jnkr.tech/blog/reconstructing-transducers	lob:Reconstructing Transducers
