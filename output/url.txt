@@ -1804,3 +1804,16 @@ ccab836e22d3fc275503543135710a4c	2026-12-23	https://pawelgrzybek.com/only-1024-b
 3dadac754466f6386bfd71217b8e5648	2026-12-23	https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html	lob:Addressing Head-of-Line Blocking in Raft
 e659091e5e2acf3800d98fe314bb4d28	2026-12-23	https://www.youtube.com/watch?v=2v4gI2tIaNg	lob:Jiggle physics in Excel
 d14c0f74cc503aea517374f0c1b993a8	2026-12-23	https://jnkr.tech/blog/reconstructing-transducers	lob:Reconstructing Transducers
+8109c4f9b76dd493e3b97d8805cdcd63	2026-12-24	https://radicle.dev/2026/12/23/radicle-1.11.0.html	lob:Radicle 1.11.0
+bec321529b77a415f7834412b4040f63	2026-12-24	https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports	lob:Please just email me security reports
+1fc5a7b7c40f9d03d9b5210fb0907b23	2026-12-24	https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html	lob:Migrating off Gmail in 14 easy steps
+7afa0a556bc5eaac439da9744c8a0928	2026-12-24	https://hexrat.cc/pages/blog/2026_12_23	lob:Predictive store forwarding on Zen 3
+129e37821152e8b5064b7e637059c096	2026-12-24	https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/	lob:Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling
+fe6e4b72434dd7bcb7f01f54fd98b33b	2026-12-24	https://sebsite.pw/w/20260910-incompletearrays.html	lob:why c can get away with incomplete arrays being a "real type" but hare can't
+68908989044bd062230a857a4daa98ac	2026-12-24	https://goliath32.com/blog/piet.html	lob:Executable PNGs for bare-metal Piet programs
+c258ace975aa253844743665e038ff7e	2026-12-24	https://www.youtube.com/watch?v=Cz3uqZJfPNA	lob:So, I rewrote my game in C3
+d3df22746d7200a8e588e76d325db8a0	2026-12-24	https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/	lob:An 8-year-old Linux kernel flaw gives attackers root access
+99c820ca80f035dcca8d4228d327de08	2026-12-24	https://www.benjoffe.com/fast-iso-week-date	lob:Fast ISO Week Date Algorithms
+ebce9fdc373f773534eacd434761dc46	2026-12-24	https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/	lob:Bloom: a (wip) design language for agentic development
+ff0f578099c5ce59f01616932c0fbd5f	2026-12-24	https://www.merlintec.com/old-self-interest/msg00259.html	lob:The Linn Rekursiv Story
+d37c85b28e38c050ab71c58e1c61e644	2026-12-24	https://vectorware.com/blog/beating-cuda-with-ordinary-rust/	lob:Beating optimized CUDA by 18% with ordinary Rust
