@@ -1817,3 +1817,19 @@ d3df22746d7200a8e588e76d325db8a0	2026-12-24	https://arstechnica.com/gadgets/2026
 ebce9fdc373f773534eacd434761dc46	2026-12-24	https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/	lob:Bloom: a (wip) design language for agentic development
 ff0f578099c5ce59f01616932c0fbd5f	2026-12-24	https://www.merlintec.com/old-self-interest/msg00259.html	lob:The Linn Rekursiv Story
 d37c85b28e38c050ab71c58e1c61e644	2026-12-24	https://vectorware.com/blog/beating-cuda-with-ordinary-rust/	lob:Beating optimized CUDA by 18% with ordinary Rust
+51c7641e045bb53cb9c4b54b50a18ee9	2026-12-25	https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks	lob:Happy Holidays to you and all of your folks
+44c980dbf912739dc7915a46407c3783	2026-12-25	https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html	lob:Futhark 1.0 released
+b08325a70c850cf8fdc489481e7faf33	2026-12-25	https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/	lob:Announcing Rust 1.101.0
+d25d81344739b3d9676bf2ef1ed585d6	2026-12-25	https://gram-editor.com/posts/release-3.8.0/	lob:Gram 3.8.0 released
+d226cacc887c5caaac8dff9b69f2c079	2026-12-25	https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html	lob:Lock SSH keys to your laptop by using its Trusted Platform Module
+4b2ca3e5a2c65d2bc1430b0068739e64	2026-12-25	https://mgba.io/2026/12/23/mgba-0.11.0/	lob:mGBA 0.11.0
+fe5aae820dd1e69ed41c79bbeb960960	2026-12-25	https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/	lob:Hundreds of papers include randomly generated data (follow-up)
+6e716cf3f4abd44c3b3e7bd884e88a8d	2026-12-25	https://abhi.now/blog/an-eink-keychain-thing/	lob:I Got an E-Ink Keychain Thing
+61b09726dd5c12a3a65d4d984a441591	2026-12-25	https://matrix.org/blog/2026/12/24/metadata-private-matrix/	lob:What if I told you Matrix can be 100% metadata private?
+955593b794a0120ce655a7bc2b980d04	2026-12-25	https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html	lob:Rendering HTML with SXML and GNU Guile (2015)
+c541db50ba546680a1fe76fabd28f209	2026-12-25	https://datagubbe.se/emu1200/	lob:TheA1200 from a power user's perspective
+48aa825d11383e67d49a0f87aef836f9	2026-12-25	https://calif.io/research/airdrop	lob:AirDrop Me If You Can
+c9efcd39b4df1601b463828b2bbb997c	2026-12-25	https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html	lob:If You Give a Module a Subtype
+b2b6767f14b5969fb80066b6c4ce6fa3	2026-12-25	https://www.youtube.com/watch?v=YgsgyhA4LpU	lob:AI agents look a lot like malware
+86a54f86b2391a073df2a3f3fde64240	2026-12-25	https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/	lob:Standing on the shoulders of giants
+6bd533c3d720d12da9b1bafafde19c60	2026-12-25	https://www.youtube.com/watch?v=xZ8RDsTFksg	lob:Unlocking the power of SQLite with coffi (JDK 22 FFI)
