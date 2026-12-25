@@ -1833,3 +1833,16 @@ c9efcd39b4df1601b463828b2bbb997c	2026-12-25	https://blog.polybdenum.com/2026/12/
 b2b6767f14b5969fb80066b6c4ce6fa3	2026-12-25	https://www.youtube.com/watch?v=YgsgyhA4LpU	lob:AI agents look a lot like malware
 86a54f86b2391a073df2a3f3fde64240	2026-12-25	https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/	lob:Standing on the shoulders of giants
 6bd533c3d720d12da9b1bafafde19c60	2026-12-25	https://www.youtube.com/watch?v=xZ8RDsTFksg	lob:Unlocking the power of SQLite with coffi (JDK 22 FFI)
+227d78f6e01d315e00670a81a62d546f	2026-12-26	https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a	lob:The Grug Brained AI-Developer: An LLM appendix
+5dd49986727b3eb07fd27842bcd76b17	2026-12-26	https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/	lob:My vibe-coded Go WiFi supplicant gets me online
+498e7381514d4be4b92a2ea21c6cc569	2026-12-26	https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend	lob:What are you doing this weekend?
+addde1caacba7756b2ca89a498a872fd	2026-12-26	https://ircdocs.horse/	lob:IRC docs and links
+f9e1e6e141f7cec6961c3cdb2ccf8d0c	2026-12-26	https://www.phoronix.com/news/KDE-Tokamak-Design-Style	lob:New "Tokamak" Visual Style Shown For KDE Plasma
+0d6438f60eee8e4a904cf309e5620c15	2026-12-26	https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/	lob:Ruby 4.1.0 Released
+25a4ab9e2de8534e2e3f9eeb9140865d	2026-12-26	https://www.youtube.com/watch?v=GLnhonvVacE	lob:Dev Mystery Hunt
+a2aaf99bff084a5515a7c4203a5de37a	2026-12-26	https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders	lob:Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage
+36612b0c51f8d91dd846276e07b8aa7a	2026-12-26	https://www.phoronix.com/news/Distrobox-2.0-Released	lob:Distrobox 2.0.0 released (rewritten in Go)
+40897c231f8f8563d0aa27020a12b264	2026-12-26	https://dzfrias.dev/blog/asan-zig-0/	lob:Writing an ASan Runtime in Zig #0
+6a8a3418df034e52f99119cd529d67ec	2026-12-26	https://scheme-index.aartaka.me/r7rs_all.html	lob:Scheme Index (R7RS large + SRFIs)
+469c4f5c98c173db2042f14a15ced7cf	2026-12-26	https://status.zerotier.com/posts/details/PEAUZTB	lob:ZeroTier data security incident
+25588327f620720b7ea8f19757c4ed94	2026-12-26	https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24	lob:New Floating Point Parsing/Formatting Implementation
