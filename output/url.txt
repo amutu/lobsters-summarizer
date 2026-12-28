@@ -1871,3 +1871,16 @@ f5e641c8b5d8636647a517245e188f92	2026-12-28	https://txt.ltdk.xyz/rusts-llm-polic
 faeeadfbf26ee28462a0cfaf44109d0a	2026-12-28	https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/	lob:ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)
 ca72cb6e43037f9aa7fd6348a66a464f	2026-12-28	https://sic.pm/about/purpose/	lob:[sic] is by humans, for humans and about humans - statement of purpose
 cdb1457f8f0ed24d8bd1f02070412316	2026-12-28	https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/	lob:Self-study - CMU Intro to Database Systems Project 2 BPlusTree
+01bebdc136cdb2b6801ba631f096ded8	2026-12-29	https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html	lob:Insecure RSA Keys in China's Passport-issuing certificates
+609e34112ba85b13786a6d87e2658408	2026-12-29	https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/	lob:Why you can't just run a newer OS on your phone (or: Device trees considered harmful)
+507516b63a7cfddb64dbd7203ff8cdcd	2026-12-29	https://chronicles.mad-scientist.club/tales/xxx/	lob:30 years on Linux, and where I'm going from there
+50656fd8433d36b15cf86a2c616957c8	2026-12-29	https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this	lob:youre telling me a QR coded this?
+3c0cc53690fe80d27a8c3fbd53301a15	2026-12-29	https://www.undeadly.org/cgi?action=article;sid=20261227194742	lob:Game of Trees moves into OpenBSD base, port removed
+9f5e432b06550e7eff34764b1b45d412	2026-12-29	https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/	lob:40c3 lobste.rs meetup
+6e47faf32f3c4e600bbace0f6eaab632	2026-12-29	https://lobste.rs/s/ylovdt/what_are_you_doing_this_week	lob:What are you doing this week?
+7b0b9a792e5eae83fb3cc6ad1e8ed5eb	2026-12-29	https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html	lob:FM Radio Cartridge for Game Boy
+97e3afc9cb7b7f49627590fbf7483128	2026-12-29	https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html	lob:Ho-ho-ho, it's a new pkgsrc (2026Q4) branch
+5b82dcab79a30765b82eb84a75691e1b	2026-12-29	https://whirling.top/fhh/	lob:Filthy Human Hands License v1.0
+cce067f5e0c632bc92a7902f9df64921	2026-12-29	https://liljedue.dk/blog/maximum-subarray-sum-2/	lob:From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo
+1f87d869fe293f2e9aac742d7e730967	2026-12-29	https://cargo-portable.netlify.app/	lob:cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot
+07609aa62e98575e2062e728d5ff2860	2026-12-29	https://obeli.sk/blog/group-fsync/	lob:SQLite with synchronous=NORMAL, without losing data
