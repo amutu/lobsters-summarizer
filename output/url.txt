@@ -1884,3 +1884,17 @@ cdb1457f8f0ed24d8bd1f02070412316	2026-12-28	https://abhinavomprakash.com/posts/c
 cce067f5e0c632bc92a7902f9df64921	2026-12-29	https://liljedue.dk/blog/maximum-subarray-sum-2/	lob:From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo
 1f87d869fe293f2e9aac742d7e730967	2026-12-29	https://cargo-portable.netlify.app/	lob:cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot
 07609aa62e98575e2062e728d5ff2860	2026-12-29	https://obeli.sk/blog/group-fsync/	lob:SQLite with synchronous=NORMAL, without losing data
+2f933edc22c2760871ad1b09e87f942b	2026-12-30	https://foal.neocities.org/post/llm_programming	lob:Why is everyone excited to be unemployed?
+a53daca0f2a6c44d25977cb6a82a102b	2026-12-30	https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/	lob:Linux man-pages are no longer maintained due to lack of funding
+c4e6c7a51ac37798de33d3b8201eb091	2026-12-30	https://crowdhailer.me/2026-12-29/statically-typed-shell/	lob:Building a statically typed shell
+294d45afef52faefca425fa673a3a798	2026-12-30	https://mastodon.online/@YaLTeR/117870110467920545	lob:niri v26.12 released
+fb682bc317e586c091b55f2b541a651a	2026-12-30	https://aartaka.me/plaintext-formats.html	lob:Nice Plaintext Formats
+aebf631d991489ef1f1ed74cf4401133	2026-12-30	https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html	lob:HTML Cheat Sheet
+9182e835bf8fae7c7a0cb9fe4e07cef4	2026-12-30	https://microfox.dev/blog/12-09-btx	lob:How Quake 3 changed my life
+b476f39c8c4729da234c7953f02ebd6d	2026-12-30	https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm	lob:The recovery of the Morris Worm's original source code, after 38 years
+e0a387a83fabc55290376b5b6a5712d7	2026-12-30	https://meli-email.org/posts/2026-12-28-Patch-workflow.html	lob:Tips for git e-mail patch workflows in meli
+a3ac2b14302528a492aede23558372d8	2026-12-30	https://deployhut.site/	lob:deployhut: Deploy configs for sourcehut pages
+f92e18d792c6c3697754464367d57010	2026-12-30	https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/	lob:BeanDeck: a Z80 SBC "cyber deck"
+1350267aafbc18318408b936d92857fc	2026-12-30	https://lite-xl.com/playground/	lob:Lite XL compiled into WebAssembly
+c741282ba2acde41462e0522757040c1	2026-12-30	https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/	lob:The Birth of 386BSD
+67442a0ca33f15b12f6730694e30bc90	2026-12-30	https://www.mjcachon.com/en/blog/ai-overviews-baidu/	lob:When a Google AI Overview sends you to Baidu URLs and… there's something “strange”
