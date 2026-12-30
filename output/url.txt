@@ -1898,3 +1898,18 @@ f92e18d792c6c3697754464367d57010	2026-12-30	https://painfuldiodes.wordpress.com/
 1350267aafbc18318408b936d92857fc	2026-12-30	https://lite-xl.com/playground/	lob:Lite XL compiled into WebAssembly
 c741282ba2acde41462e0522757040c1	2026-12-30	https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/	lob:The Birth of 386BSD
 67442a0ca33f15b12f6730694e30bc90	2026-12-30	https://www.mjcachon.com/en/blog/ai-overviews-baidu/	lob:When a Google AI Overview sends you to Baidu URLs and… there's something “strange”
+2bdb435ac6b95632de5af1b336359b4f	2026-12-31	https://gleam.run/news/banning-zerover-and-verifying-semver/	lob:Banning ZeroVer and verifying SemVer | Gleam v1.20.0
+0d150dda4e527570f27e12582d414212	2026-12-31	https://hugovk.dev/blog/2026/upgrading-ssh-keys/	lob:Upgrading SSH keys
+7a1009b60cb3020cc3f89e0367496ee4	2026-12-31	https://mathstodon.xyz/@byorgey/117673139818437657	lob:The story of my reward check from Don Knuth
+2d0a33a758330418dd01907d013467b5	2026-12-31	https://blog.ofdisorder.de/blogs/006.html	lob:Why I love Julia
+c4135f61bdf92b3cb257ce8db347498e	2026-12-31	https://matthewsanabria.com/posts/leaving-github-personally/	lob:I'm Leaving GitHub, Personally
+bf08397c4ec1f2a9da619af4642b49b4	2026-12-31	https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/	lob:The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC
+6f4f4ef370345e2e7c25b4ba4fa87b51	2026-12-31	https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/	lob:Drawing 2D SDFs as if they were vector shapes
+4269cdc1110d35088053f6fcf0fc6e7f	2026-12-31	https://fzakaria.com/2026/12/30/break-or-die	lob:Break or die
+d14b799cb76b0c78ca18d6e0f4957ff5	2026-12-31	https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027	lob:London meetup - 24th Jan 2027
+684b9bf1f25e4f0549299335047be148	2026-12-31	https://techiavellian.com/fonts-can-do-what/	lob:Fonts can do WHAT?
+7e3e63d11d1c6564cf467d6561568a68	2026-12-31	https://kol-ot.org/en/	lob:Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline
+78a4172769e83bc49bb637c4a93e8c2d	2026-12-31	https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html	lob:A deep dive into an NSO zero-click iMessage exploit (2021)
+b9ae9c7cf2de20814d615b8ef23274e7	2026-12-31	https://tomekw.com/clojure-licensing-gaps/	lob:32 of the top 100 Clojure projects have licensing or provenance gaps
+7b031eb43ee8f71a3042b23a489d85f7	2026-12-31	https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/	lob:File descriptors with strings attached
+68ac19ee3e9d4ae5a64ec3ccf24d4f59	2026-12-31	https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again	lob:Ooops they did it again
